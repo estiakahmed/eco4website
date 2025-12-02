@@ -1,0 +1,868 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>EGO FORM</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  <!-- font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+<!-- Swiper CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<style>
+    /* ---------------------- */
+/* FORM CONTAINER STYLING */
+/* ---------------------- */
+
+.application-form {
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 35px;
+    background: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 4px 25px rgb(0 0 0 / 6%);
+    font-family: "Poppins", sans-serif;
+    color: #333;
+}
+
+.application-form p {
+    font-size: 20px;
+    margin-bottom: 45px;
+    font-weight: 600;
+    color: #000;
+}
+
+.application-form label {
+    font-weight: 500;
+    margin-bottom: 6px;
+    display: block;
+    font-size: 16px;
+    font-weight: 400;
+}
+
+/* Spacing for each form section */
+.mainconditiondiv,
+.questions,
+.questions1,
+.questions2,
+.question3,
+.contactinfoform {
+    margin-bottom: 33px;
+}
+
+/* ---------------------- */
+/* RADIO BUTTONS FLEX ROW */
+/* ---------------------- */
+
+.optionsdiv {
+    display: flex;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.optionsdiv label {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    cursor: pointer;
+}
+
+/* Boiler year radio row */
+.question3 ul {
+    display: flex;
+    gap: 25px;
+    padding: 0;
+}
+
+.question3 li {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+input[type="radio"] {
+    accent-color: #E21E24;
+    transform: scale(1.1);
+    cursor: pointer;
+}
+
+/* ---------------------- */
+/* INPUTS & SELECT FIELDS */
+/* ---------------------- */
+
+input[type="text"],
+select {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #dcdcdc;
+    border-radius: 5px;
+    font-size: 16px;
+    transition: 0.2s ease;
+    background: #fff;
+    font-weight: 300;
+}
+
+input[type="text"]:focus,
+select:focus {
+    border-color: #E21E24;
+    outline: none;
+    box-shadow: 0 0 6px #E21E24(0,76,169,0.3);
+}
+
+/* ---------------------- */
+/* CONTACT FORM 2-COLUMNS */
+/* ---------------------- */
+
+
+
+/* Make labels full-width across 2 columns */
+
+
+
+
+/* ---------------------- */
+/* SUBMIT BUTTON */
+/* ---------------------- */
+
+.submit-btn {
+    width: 100%;
+    background: #E21E24;
+    padding: 14px;
+    font-size: 16px;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+    font-weight: 600;
+    margin-top: 10px;
+}
+
+.submit-btn:hover {
+    background: #E21E24;
+}
+
+/* ---------------------- */
+/* RESPONSIVE */
+/* ---------------------- */
+
+@media (max-width: 600px) {
+
+    .contactinfoform {
+        grid-template-columns: 1fr;
+    }
+
+    .contactinfoform label,
+    .contactinfoform input,
+    .contactinfoform select {
+        grid-column: span 1 !important;
+    }
+
+    .question3 ul {
+        flex-direction: column;
+        gap: 10px;
+    }
+}
+.optionsdiv label {
+    font-size: 16px !important;
+    font-weight: 400;
+}
+.name_email {
+    display: flex;
+    justify-content: space-between;
+    gap: 16px;
+}
+
+.name {
+    width: 50%;
+}
+
+.email {
+    width: 50%;
+}
+
+.phone_post_code {
+    display: flex;
+    justify-content: space-between;
+    gap: 16px;
+    margin-top: 20px;
+}
+
+.phone_post_code .phone {
+    width: 50%;
+}
+
+.phone_post_code .postcode {
+    width: 50%;
+}
+
+.lst_options .doors {
+    width: 50%;
+}
+
+.lst_options .besttime {
+    width: 50%;
+}
+
+.lst_options {
+    display: flex;
+    gap: 16px;
+    margin-top: 20px;
+}
+
+
+ /* Popup styling */
+  #eligibility-popup {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.5);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 9999;
+  }
+  #eligibility-popup.hidden {
+    display: none;
+  }
+  .popup-content {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    text-align: center;
+    width: 90%;
+    max-width: 400px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+  }
+  .popup-content h3 {
+    color: #c00;
+    margin-bottom: 10px;
+    font-size: 20px;
+  }
+  .popup-content button {
+    margin-top: 15px;
+    background: #E21E24;
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 5px;
+    cursor: pointer;
+  }
+  span.error {
+    font-size: 14px;
+    font-weight: 500;
+    color: red;
+}
+@media screen and (max-width: 768px) {
+  .name_email {
+    flex-direction: column;
+  }
+
+  .name_email .name {
+    width: 100%;
+  }
+
+  .name_email .email {
+    width: 100%;
+  }
+
+  .phone_post_code {
+    flex-direction: column;
+  }
+
+  .phone_post_code .phone {
+    width: 100%;
+  }
+
+  .phone_post_code .postcode {
+    width: 100%;
+  }
+
+  .lst_options {
+    flex-direction: column;
+  }
+
+  .lst_options .doors {
+    width: 100%;
+  }
+
+  .lst_options .besttime {
+    width: 100%;
+  }
+
+  .optionsdiv {
+    flex-direction: column;
+    gap: 5px;
+  }
+}
+
+</style>
+<body>
+
+
+<nav class="navbar navbar-expand-lg ">
+  <div class="container">
+    <!-- Left side: Logo -->
+    <a class="navbar-brand" href="index.html">
+      <img src="img/logo.png" alt="Logo" height="50">
+    </a>
+
+    
+  </div>
+</nav>
+
+
+
+<main>
+  <section class="topheaderformtitle">
+    <h5>Upgrade to an eco friendly boiler today</h5>
+  </section>
+
+
+    <section class="mainformsection">
+        <div class="container">
+            <div class="row">
+                <div class="col-12">
+                    <div class="formdiv">
+                        
+
+      <form class="application-form" id="mainform" action="">
+          <p>Please fill the following details to submit your application.</p>
+
+          <div class="mainconditiondiv">
+              <label>What is your home ownership status? *</label>
+              <div class="optionsdiv">
+                  <label><input type="radio" name="home_owner_status" value="homeowner"> Homeowner</label>
+                  <label><input type="radio" name="home_owner_status" value="private_tenant"> Private Tenant</label>
+                  <label><input type="radio" name="home_owner_status" value="council_house"> Council House</label>
+              </div>
+              <span class="error homeownererror"></span>
+          </div>
+          <!-- Popup -->
+      <div id="eligibility-popup" class="hidden">
+        <div class="popup-content">
+          <h3 id="popup-title"></h3>
+          <p id="popup-message"></p>
+          <button id="close-popup">Close</button>
+        </div>
+      </div>
+
+          <div class="questions">
+              <label>Do you or anyone in your household claim benefits? *</label>
+              <select id="benefit-select" required>
+                  <option disabled selected>Select your Benefits</option>
+                  <option>Income Related Employment & Support Allowance (ESA)</option>
+                  <option>Income Support (IS)</option>
+                  <option>Pension Guarantee Credit</option>
+                  <option>Working Tax Credit (WTC)</option>
+                  <option>Child Tax Credit (CTC)</option>
+                  <option>Universal Credit (UC)</option>
+                  <option>Housing Benefit</option>
+                  <option>Pension Savings Credit</option>
+                  <option>Not Sure</option>
+              </select>
+              <span class="error benefiterror"></span>
+          </div>
+
+          <div class="questions1">
+              <label>What is your existing boiler type? *</label>
+              <select id="boiler-select" required>
+                  <option disabled selected>Select your Boiler Type</option>
+                  <option>Combi Boiler - (No Tank Attached)</option>
+                  <option>Boiler With A Tank Attached</option>
+                  <option>No Heating System Fitted</option>
+                  <option>Back Boiler Behind The Fire</option>
+                  <option>Unsure</option>
+              </select>
+              <span class="error boilertypeerror"></span>
+          </div>
+
+          <div class="questions2">
+              <label>What fuel does your boiler use? *</label>
+              <select id="boiler-use-gas" required>
+                  <option disabled selected>Select your Fuel</option>
+                  <option>Mains Gas</option>
+                  <option>LPG</option>
+                  <option>Oil</option>
+                  <option>Electric</option>
+              </select>
+              <span class="error boilerusegaserror"></span>
+          </div>
+
+          <div class="question3">
+          <label>Was your boiler installed before April 2005? *</label>
+
+          <div class="optionsdiv">
+              <label>
+                  <input type="radio" name="boiler_year" value="Yes">
+                  Yes
+              </label>
+
+              <label>
+                  <input type="radio" name="boiler_year" value="No">
+                  No
+              </label>
+
+              <label>
+                  <input type="radio" name="boiler_year" value="No Boiler and Radiator">
+                  No Boiler and Radiator
+              </label>
+          </div>
+          <span class="error year_error"></span>
+      </div>
+
+
+          <div class="contactinfoform">
+              <div class="name_email">
+                  <div class="name">
+                      <label>Name</label>
+                      <input type="text" name="name" placeholder="Name" id="name">
+                      <span class="error nameerror"></span>
+                  </div>
+                  <div class="email">
+                      <label>Email</label>
+                    <input type="text" placeholder="email" id="email">
+                      <span class="error emailerror"></span>
+
+                  </div>
+              </div>
+              
+
+              <div class="phone_post_code">
+                  <div class="phone">
+                      <label>Phone</label>
+                      <input type="text" name="phone" placeholder="phone" id="phone">
+                      <span class="error phoneerror"></span>
+
+                  </div>
+
+                  <div class="postcode">
+                      <label>Post Code *</label>
+                      <input type="text" placeholder="postcode" name="postcode" id="postcode">
+                      <span class="error postcodeerror"></span>
+
+                  </div>
+              </div>
+              
+
+              
+
+              <div class="lst_options">
+                  <div class="doors">
+                      <label>Door Steps</label>
+                    <input type="text" name="door_steps" id="doorsteps">
+                      <span class="error doorstep_error"></span>
+
+                  </div>
+
+                  <div class="besttime">
+                      <label>Best time to contact you?</label>
+              <select id="bestTime">
+                  <option disabled selected>Select an Option</option>
+                  <option>Morning</option>
+                  <option>Afternoon</option>
+                  <option>Evening</option>
+                  <option>Other</option>
+              </select>
+              <span class="error bestTimeError"></span>
+                  </div>
+              </div>
+
+              
+                  <!-- Image Upload Field -->
+      <div id="custom-file-upload" class="wpforms-field wpforms-field-file-upload">
+        <label class="wpforms-field-label" for="uploadImages">
+          Attaching pictures here will help us to fast track your application
+        </label>
+
+      <div id="dropzone-area" class="wpforms-uploader dz-clickable">
+        <div class="dz-message">
+          <svg viewBox="0 0 640 640" width="50px" height="50px" fill="currentColor" aria-hidden="true">
+            <path d="M352 173.3L352 384C352 401.7 337.7 416 320 416C302.3 416 288 401.7 288 384L288 173.3L246.6 214.7C234.1 227.2 213.8 227.2 201.3 214.7C188.8 202.2 188.8 181.9 201.3 169.4L297.3 73.4C309.8 60.9 330.1 60.9 342.6 73.4L438.6 169.4C451.1 181.9 451.1 202.2 438.6 214.7C426.1 227.2 405.8 227.2 393.3 214.7L352 173.3zM320 464C364.2 464 400 428.2 400 384L480 384C515.3 384 544 412.7 544 448L544 480C544 515.3 515.3 544 480 544L160 544C124.7 544 96 515.3 96 480L96 448C96 412.7 124.7 384 160 384L240 384C240 428.2 275.8 464 320 464zM464 488C477.3 488 488 477.3 488 464C488 450.7 477.3 440 464 440C450.7 440 440 450.7 440 464C440 477.3 450.7 488 464 488z"></path>
+          </svg>
+          <span class="modern-title">Drag &amp; Drop Files, <span>Choose Files to Upload</span></span>
+        </div>
+        <input type="file" id="uploadImages" name="uploadImages[]" multiple accept="image/*" hidden>
+        <input type="hidden" id="uploadedImages" name="uploadedImages">
+
+      </div>
+
+        <span class="error uploaderror"></span>
+      </div>
+              
+          </div>
+
+
+
+
+          <button class="submit-btn">Submit Application</button>
+      </form>
+
+
+
+
+
+                    </div>
+                    <div class="thankyoudiv" role="status" aria-live="polite">
+  <div class="ty-icon" aria-hidden="true">
+    <!-- simple SVG check -->
+    <svg viewBox="0 0 24 24" width="40" height="40" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M20 6L9 17l-5-5"/>
+    </svg>
+  </div>
+  <h4>Thank You</h4>
+  <p>We received your application. We will contact you soon.</p>
+</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+<section class="reviews-section">
+  <div class="container-fluid">
+    <div class="swiper mySwiper">
+      <div class="swiper-wrapper">
+
+        <!-- Review 1 -->
+        <div class="swiper-slide">
+          <div class="review-card">
+            <div class="review-header">
+              <img src="https://lh3.googleusercontent.com/a/ACg8ocJhWENDejtg3VIGXy_uCIgcw1_1JHr_qjbd_lh7RguEKLd24Q=w40-h40-c-rp-mo-br100" class="profile" alt="">
+              <div>
+                <div class="review-name">Anthony Roberts</div>
+                <div class="review-date">1 month ago</div>
+              </div>
+
+              <div class="google_logo">
+                <img src="img/icon.svg" alt="">
+              </div>
+            </div>
+            <div class="review-stars">
+              <img src="https://cdn.trustindex.io/assets/platform/Google/star/f.svg" alt="star" repeat="5">
+              <img src="https://cdn.trustindex.io/assets/platform/Google/star/f.svg" alt="star">
+              <img src="https://cdn.trustindex.io/assets/platform/Google/star/f.svg" alt="star">
+              <img src="https://cdn.trustindex.io/assets/platform/Google/star/f.svg" alt="star">
+              <img src="https://cdn.trustindex.io/assets/platform/Google/star/f.svg" alt="star">
+            </div>
+            <div class="review-text">
+              The guy came for the survey (Rohail Haseeb). Service was excellent — very well mannered, kind, and talked me through the whole process. A credit to his profession and he was very well dressed as well.
+            </div>
+            <div class="read-more">Read more</div>
+          </div>
+        </div>
+
+        <!-- Review 2 -->
+        <div class="swiper-slide">
+          <div class="review-card">
+            <div class="review-header">
+              <img src="https://lh3.googleusercontent.com/a/ACg8ocL781au4vzuABf6M1dBEfOl-tscxrCnZMels8GnyJAndFHPhw=w40-h40-c-rp-mo-ba2-br100" class="profile" alt="">
+              <div>
+                <div class="review-name">Truth Be Known</div>
+                <div class="review-date">6 months ago</div>
+              </div>
+              <div class="google_logo">
+                <img src="img/icon.svg" alt="">
+              </div>
+            </div>
+            <div class="review-stars">
+              <img src="https://cdn.trustindex.io/assets/platform/Google/star/f.svg" alt="star">
+              <img src="https://cdn.trustindex.io/assets/platform/Google/star/f.svg" alt="star">
+              <img src="https://cdn.trustindex.io/assets/platform/Google/star/f.svg" alt="star">
+              <img src="https://cdn.trustindex.io/assets/platform/Google/star/f.svg" alt="star">
+              <img src="https://cdn.trustindex.io/assets/platform/Google/star/f.svg" alt="star">
+            </div>
+            <div class="review-text">
+              Dirk and Dean came to install my new boiler. They were professional, friendly, and courteous. Any question I asked was thoroughly explained. The back office is also very efficient and friendly, especially lovely Aimen. I am extremely happy and grateful to have a new boiler which I was eligible for under the Government grant scheme and it’s absolutely free of any charge.
+            </div>
+            <div class="read-more">Read more</div>
+          </div>
+        </div>
+
+        <!-- Review 3 -->
+        <div class="swiper-slide">
+          <div class="review-card">
+            <div class="review-header">
+              <img src="https://lh3.googleusercontent.com/a/ACg8ocK5yxgMdfM2miVB1eC72tL1CPoRSN30kaZHQW7GZYWyzSqQbeUU=w40-h40-c-rp-mo-ba3-br100" class="profile" alt="">
+              <div>
+                <div class="review-name">Sonia Eastwood</div>
+                <div class="review-date">12 months ago</div>
+              </div>
+              <div class="google_logo">
+                <img src="img/icon.svg" alt="">
+              </div>
+            </div>
+            <div class="review-stars">
+              <img src="https://cdn.trustindex.io/assets/platform/Google/star/f.svg" alt="star">
+              <img src="https://cdn.trustindex.io/assets/platform/Google/star/f.svg" alt="star">
+              <img src="https://cdn.trustindex.io/assets/platform/Google/star/f.svg" alt="star">
+              <img src="https://cdn.trustindex.io/assets/platform/Google/star/f.svg" alt="star">
+              <img src="https://cdn.trustindex.io/assets/platform/Google/star/f.svg" alt="star">
+            </div>
+            <div class="review-text">
+              At first I was sceptical and thought maybe a scam. But it turned out absolutely brilliant. Had loft installation, trickle vents, extractor fans, and a new boiler with smart rads and wireless thermometer. The team was polite, professional, and left no mess. All done from filling out form to install within a few days. Thank you to all.
+            </div>
+            <div class="read-more">Read more</div>
+          </div>
+        </div>
+
+        <!-- Review 4 -->
+        <div class="swiper-slide">
+          <div class="review-card">
+            <div class="review-header">
+              <img src="https://lh3.googleusercontent.com/a/ACg8ocLemAHpq7pMQY7y1TpnpS31h9MlojWIm9wGVGBCsYMKSWyNjQ=w40-h40-c-rp-mo-br100" class="profile" alt="">
+              <div>
+                <div class="review-name">Caroline Palmer</div>
+                <div class="review-date">13 months ago</div>
+              </div>
+              <div class="google_logo">
+                <img src="img/icon.svg" alt="">
+              </div>
+            </div>
+            <div class="review-stars">
+              <img src="https://cdn.trustindex.io/assets/platform/Google/star/f.svg" alt="star">
+              <img src="https://cdn.trustindex.io/assets/platform/Google/star/f.svg" alt="star">
+              <img src="https://cdn.trustindex.io/assets/platform/Google/star/f.svg" alt="star">
+              <img src="https://cdn.trustindex.io/assets/platform/Google/star/f.svg" alt="star">
+              <img src="https://cdn.trustindex.io/assets/platform/Google/star/f.svg" alt="star">
+            </div>
+            <div class="review-text">
+              Absolutely perfect service. Polite, careful, and very helpful. Cleaned everything, kept me informed, efficient, made no mess. Would highly recommend. Thank you for a lovely experience and top class. Munaf Ali was extremely professional and did an amazing job.
+            </div>
+            <div class="read-more">Read more</div>
+          </div>
+        </div>
+        <!-- Review 4 -->
+        <div class="swiper-slide">
+          <div class="review-card">
+            <div class="review-header">
+              <img src="https://lh3.googleusercontent.com/a/ACg8ocLemAHpq7pMQY7y1TpnpS31h9MlojWIm9wGVGBCsYMKSWyNjQ=w40-h40-c-rp-mo-br100" class="profile" alt="">
+              <div>
+                <div class="review-name">Caroline Palmer</div>
+                <div class="review-date">13 months ago</div>
+              </div>
+            </div>
+            <div class="review-stars">
+              <img src="https://cdn.trustindex.io/assets/platform/Google/star/f.svg" alt="star">
+              <img src="https://cdn.trustindex.io/assets/platform/Google/star/f.svg" alt="star">
+              <img src="https://cdn.trustindex.io/assets/platform/Google/star/f.svg" alt="star">
+              <img src="https://cdn.trustindex.io/assets/platform/Google/star/f.svg" alt="star">
+              <img src="https://cdn.trustindex.io/assets/platform/Google/star/f.svg" alt="star">
+            </div>
+            <div class="review-text">
+              Absolutely perfect service. Polite, careful, and very helpful. Cleaned everything, kept me informed, efficient, made no mess. Would highly recommend. Thank you for a lovely experience and top class. Munaf Ali was extremely professional and did an amazing job.
+            </div>
+            <div class="read-more">Read more</div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Swiper Controls -->
+ 
+      <div class="swiper-button-prev"></div>
+      <div class="swiper-button-next"></div>
+    </div>
+  </div>
+</section>
+
+
+<section class="partners">
+  <div class="container">
+    <h1 class="partnerh">In Partnership With</h1>
+
+    <!-- Swiper -->
+    <div class="swiper myPartners">
+      <div class="swiper-wrapper">
+
+        <!-- Slide 1 -->
+        <div class="swiper-slide">
+          <img src="https://vividsol.dev/eco/wp-content/uploads/2024/10/4-logo.jpg"
+               alt="4 logo" class="partner-logo">
+        </div>
+
+        <!-- Slide 2 -->
+        <div class="swiper-slide">
+          <img src="https://vividsol.dev/eco/wp-content/uploads/2024/10/3-logo.jpg"
+               alt="3 logo" class="partner-logo">
+        </div>
+
+        <!-- Slide 3 -->
+        <div class="swiper-slide">
+          <img src="https://vividsol.dev/eco/wp-content/uploads/2024/10/2-logo.jpg"
+               alt="2 logo" class="partner-logo">
+        </div>
+
+        <!-- Slide 4 -->
+        <div class="swiper-slide">
+          <img src="https://vividsol.dev/eco/wp-content/uploads/2024/10/1-logo.jpg"
+               alt="1 logo" class="partner-logo">
+        </div>
+        <!-- Slide 1 -->
+        <div class="swiper-slide">
+          <img src="https://vividsol.dev/eco/wp-content/uploads/2024/10/4-logo.jpg"
+               alt="4 logo" class="partner-logo">
+        </div>
+
+        <!-- Slide 2 -->
+        <div class="swiper-slide">
+          <img src="https://vividsol.dev/eco/wp-content/uploads/2024/10/3-logo.jpg"
+               alt="3 logo" class="partner-logo">
+        </div>
+
+        <!-- Slide 3 -->
+        <div class="swiper-slide">
+          <img src="https://vividsol.dev/eco/wp-content/uploads/2024/10/2-logo.jpg"
+               alt="2 logo" class="partner-logo">
+        </div>
+
+        <!-- Slide 4 -->
+        <div class="swiper-slide">
+          <img src="https://vividsol.dev/eco/wp-content/uploads/2024/10/1-logo.jpg"
+               alt="1 logo" class="partner-logo">
+        </div>
+        
+
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+
+
+<footer class="bg-dark text-white py-5">
+  <div class="container">
+    <div class="row gy-4">
+      
+      <!-- Logo + Description -->
+      <div class="col-12 col-md-12 col-lg-12">
+        <div class="footerlogo">
+<a href="#">
+          <img src="img/logo-white.png"
+               alt="Eco Boiler Grants" class="img-fluid mb-3">
+        </a>
+        </div>
+        
+        <p class="small">
+          ECO4 Boiler Grants is your trusted energy provider helping bring you the best that ECO4 can offer. 
+          We have helped thousands of customers lower their bills and make their homes warmer and cozier.
+        </p>
+        <div class="d-flex gap-3 mt-3">
+          <a href="#" class="text-white"><i class="fab fa-facebook fa-lg"></i></a>
+          <a href="#" class="text-white"><i class="fab fa-instagram fa-lg"></i></a>
+          <a href="#" class="text-white"><i class="fab fa-twitter fa-lg"></i></a>
+        </div>
+      </div>
+
+      
+
+    </div>
+
+    <!-- Bottom Line -->
+    <div class="border-top border-light mt-4 pt-4 text-center">
+      <p class="mb-1 small">
+        ECO Boiler Grants UK is a Ltd company registered in England and Wales (Company Number 15234817).
+        We work closely with Manchester Energy Grants Ltd, a PAS 2035, Gas Safe & Trustmark registered company.
+      </p>
+      <p class="mb-0 small mt-5">&copy; 2025 Eco Boiler Grants | All Rights Reserved.</p>
+    </div>
+  </div>
+</footer>
+
+
+
+
+
+
+<!-- Swiper JS -->
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+    crossorigin="anonymous"></script>
+    <script>
+  const swiper = new Swiper('.mySwiper', {
+    slidesPerView: 4,
+    spaceBetween: 25,
+    loop: true,
+    autoplay: {
+      delay: 6000,
+      disableOnInteraction: false,
+    },
+    pagination: {
+      el: '.swiper-pagination',
+      clickable: true,
+    },
+    navigation: {
+      nextEl: '.swiper-button-next',
+      prevEl: '.swiper-button-prev',
+    },
+    breakpoints: {
+      0: { slidesPerView: 1 },
+      768: { slidesPerView: 2 },
+      1200: { slidesPerView: 4 }
+    }
+  });
+
+  // Read More Toggle
+  document.querySelectorAll('.read-more').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const text = btn.previousElementSibling;
+      text.classList.toggle('expanded');
+      btn.textContent = text.classList.contains('expanded') ? 'Hide' : 'Read more';
+    });
+  });
+</script>
+<script>
+  // 🔹 Initialize Swiper
+  const partnersSwiper = new Swiper('.myPartners', {
+    slidesPerView: 4,
+    spaceBetween: 30,
+    loop: true,
+    speed: 5000,          // match Elementor’s long smooth slide
+    autoplay: {
+      delay: 0,           // continuous motion
+      disableOnInteraction: false,
+    },
+    freeMode: true,
+    freeModeMomentum: false,
+    grabCursor: true,
+    breakpoints: {
+      0:   { slidesPerView: 1 },
+      576: { slidesPerView: 2 },
+      992: { slidesPerView: 4 }
+    }
+  });
+</script>
+<script>
+
+</script>
+
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>
